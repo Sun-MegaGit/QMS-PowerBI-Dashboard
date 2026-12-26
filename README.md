@@ -1,4 +1,4 @@
-# QMS-PowerBI-Dashboard
+# Pharma QMS-PowerBI-Dashboard
 PowerBI, Excel, DAX
 
 
